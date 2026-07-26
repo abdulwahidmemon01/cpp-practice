@@ -1,2 +1,12 @@
-# cpp-practice
-C++ practice programs and problem solving
+# C++ Practice
+
+This repository contains my C++ programming practice.
+
+## Topics Covered
+- Variables
+- Conditional Statements
+- Loops
+- Functions
+- Arrays
+- OOP Concepts
+- Problem Solving
